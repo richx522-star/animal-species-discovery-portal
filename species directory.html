@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Species Directory | FaunaFind</title>
+    <link rel="stylesheet" href="./index.css">
+    <link rel="stylesheet" href="./species-directory.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header (Consistent with your index.html design) -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-leaf"></i> Fauna<span>Find</span>
+            </a>
+            <nav class="nav-links">
+                <a href="./index.html">Home</a>
+                <a href="./species directory.html">Species Directory</a>
+                <a href="./expeditions.html"></a>Expeditions</a>
+                <a href="./conservation.html">Conservation</a>
+                <a href="./map.html">Map</a>
+            </nav>
+            <div class="header-actions">
+                <button class="search-trigger"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <a href="#" class="btn btn-primary">Report a Finding</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="directory-main">
+        <!-- Directory Hero Banner -->
+        <section class="directory-hero">
+            <div class="container">
+                <span class="sub-title">Global Database</span>
+                <h1>Species Directory</h1>
+                <p>Explore authenticated taxonomic records, tracking metrics, and genetic profiles documented across Earth's shifting biomes.</p>
+            </div>
+        </section>
+
+        <!-- Main Workspace: Sidebar + Grid layout -->
+        <div class="container directory-workspace">
+            
+            <!-- Filter Control Sidebar -->
+            <aside class="filter-sidebar">
+                <div class="filter-widget">
+                    <h3>Search Registry</h3>
+                    <div class="sidebar-search">
+                        <input type="text" placeholder="Enter keyword, scientific name...">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+                </div>
+
+                <div class="filter-widget">
+                    <h3>Taxonomic Class</h3>
+                    <ul class="filter-options">
+                        <li><label><input type="checkbox" checked> All Classes</label></li>
+                        <li><label><input type="checkbox"> Mammalia</label></li>
+                        <li><label><input type="checkbox"> Reptilia</label></li>
+                        <li><label><input type="checkbox"> Aves</label></li>
+                        <li><label><input type="checkbox"> Amphibia</label></li>
+                        <li><label><input type="checkbox"> Actinopterygii</label></li>
+                    </ul>
+                </div>
+
+                <div class="filter-widget">
+                    <h3>Conservation Status</h3>
+                    <ul class="filter-options">
+                        <li><label><input type="checkbox"> New Discovery</label></li>
+                        <li><label><input type="checkbox"> Critically Endangered</label></li>
+                        <li><label><input type="checkbox"> Data Deficient</label></li>
+                        <li><label><input type="checkbox"> Vulnerable</label></li>
+                    </ul>
+                </div>
+
+                <div class="filter-widget">
+                    <h3>Global Zone</h3>
+                    <ul class="filter-options">
+                        <li><label><input type="checkbox"> Palearctic</label></li>
+                        <li><label><input type="checkbox"> Indo-Malayan</label></li>
+                        <li><label><input type="checkbox"> Neotropical</label></li>
+                        <li><label><input type="checkbox"> Australasian</label></li>
+                    </ul>
+                </div>
+            </aside>
+
+            <!-- Results Column -->
+            <section class="directory-results">
+                <!-- Toolbar metadata -->
+                <div class="results-toolbar">
+                    <p class="results-count">Showing <strong>248</strong> Verified Taxonomic Entries</p>
+                    <div class="results-sort">
+                        <label for="sort-select">Sort By:</label>
+                        <select id="sort-select">
+                            <option>Recent Publication Date</option>
+                            <option>Taxonomic Hierarchy</option>
+                            <option>Threat Severity Index</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Cards Framework Layout -->
+                <div class="directory-grid">
+                    
+                    <!-- Card 1 -->
+                    <article class="species-card">
+                        <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=600&q=80');">
+                            <span class="badge status-new">New Discovery</span>
+                        </div>
+                        <div class="card-content">
+                            <span class="species-class">Mammalia • Panthera</span>
+                            <h3>Clouded Nebula Leopard</h3>
+                            <p>Found deep in the misty peaks of the Eastern Himalayas, displaying unique celestial coat variations.</p>
+                            <div class="card-meta">
+                                <span><i class="fa-solid fa-location-dot"></i> Himalayas</span>
+                                <span><strong>June 2026</strong></span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 2 -->
+                    <article class="species-card">
+                        <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1504450758481-7338eba7524a?auto=format&fit=crop&w=600&q=80');">
+                            <span class="badge status-endangered">Critically Endangered</span>
+                        </div>
+                        <div class="card-content">
+                            <span class="species-class">Reptilia • Gekkonidae</span>
+                            <h3>Sapphire-Tailed Gecko</h3>
+                            <p>An extraordinary nocturnal gecko discovered on an isolated limestone karst island in the Pacific.</p>
+                            <div class="card-meta">
+                                <span><i class="fa-solid fa-location-dot"></i> Polynesia</span>
+                                <span><strong>May 2026</strong></span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 3 -->
+                    <article class="species-card">
+                        <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1552410260-0fd9b577afa6?auto=format&fit=crop&w=600&q=80');">
+                            <span class="badge status-verified">Verified</span>
+                        </div>
+                        <div class="card-content">
+                            <span class="species-class">Aves • Paradiseidae</span>
+                            <h3>Emerald Ribbon Bird</h3>
+                            <p>Documented by drone mapping crews inside the dense, untouched canopies of the New Guinea rainforest.</p>
+                            <div class="card-meta">
+                                <span><i class="fa-solid fa-location-dot"></i> New Guinea</span>
+                                <span><strong>April 2026</strong></span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 4 -->
+                    <article class="species-card">
+                        <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1512428813834-c702c7702b78?auto=format&fit=crop&w=600&q=80');">
+                            <span class="badge status-new">New Discovery</span>
+                        </div>
+                        <div class="card-content">
+                            <span class="species-class">Amphibia • Anura</span>
+                            <h3>Glass Crystalline Frog</h3>
+                            <p>A translucent amphibian variant showing completely visible internal cardiovascular pathways, located near Amazon cascades.</p>
+                            <div class="card-meta">
+                                <span><i class="fa-solid fa-location-dot"></i> Amazon Basin</span>
+                                <span><strong>March 2026</strong></span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 5 -->
+                    <article class="species-card">
+                        <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=600&q=80');">
+                            <span class="badge status-verified">Verified</span>
+                        </div>
+                        <div class="card-content">
+                            <span class="species-class">Actinopterygii • Syngnathidae</span>
+                            <h3>Abyssal Solar Seadragon</h3>
+                            <p>Collected by remote telemetry submersibles tracking dynamic marine currents at bathypelagic ocean levels.</p>
+                            <div class="card-meta">
+                                <span><i class="fa-solid fa-location-dot"></i> Tasman Sea</span>
+                                <span><strong>Jan 2026</strong></span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 6 -->
+                    <article class="species-card">
+                        <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1579353977828-2a4eab540b9a?auto=format&fit=crop&w=600&q=80');">
+                            <span class="badge status-endangered">Critically Endangered</span>
+                        </div>
+                        <div class="card-content">
+                            <span class="species-class">Mammalia • Chiroptera</span>
+                            <h3>Obsidian Velvet Bat</h3>
+                            <p>Spotted exclusively during total dark phases within geothermal cave networks of Madagascar's volcanic structures.</p>
+                            <div class="card-meta">
+                                <span><i class="fa-solid fa-location-dot"></i> Madagascar</span>
+                                <span><strong>Nov 2025</strong></span>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+                <!-- Pagination Structure -->
+                <nav class="pagination-container" aria-label="Directory Pagination">
+                    <a href="#" class="page-arrow disabled"><i class="fa-solid fa-chevron-left"></i></a>
+                    <a href="#" class="page-number active">1</a>
+                    <a href="#" class="page-number">2</a>
+                    <a href="#" class="page-number">3</a>
+                    <span class="page-divider">...</span>
+                    <a href="#" class="page-number">14</a>
+                    <a href="#" class="page-arrow"><i class="fa-solid fa-chevron-right"></i></a>
+                </nav>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer (Consistent with your index.html design) -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col description-col">
+                <a href="#" class="logo footer-logo">
+                    <i class="fa-solid fa-leaf"></i> Fauna<span>Find</span>
+                </a>
+                <p class="footer-desc">
+                    FaunaFind is an open-access global biodiversity network dedicated to cataloging undiscovered, rare, and endangered animal species to push the boundaries of conservation science.
+                </p>
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Exploration</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Species Index Matrix</a></li>
+                    <li><a href="#">Active Field Journals</a></li>
+                    <li><a href="#">Conservation Grants</a></li>
+                    <li><a href="#">Taxonomic Submission Guidelines</a></li>
+                    <li><a href="#">Global Bio-Map Framework</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Resources & Legal</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Open API Access</a></li>
+                    <li><a href="#">Research Permissions</a></li>
+                    <li><a href="#">Data Privacy Shield</a></li>
+                    <li><a href="#">Terms of Taxonomy Use</a></li>
+                    <li><a href="#">Contact Editorial Board</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col contact-col">
+                <h4>Global Headquarters</h4>
+                <p class="address-text">
+                    <i class="fa-solid fa-building-columns"></i>
+                    The International Bio-Diversity Institute<br>
+                    Suite 404, Eco-Systems Tower<br>
+                    Geneva, 1201 Switzerland
+                </p>
+                <p class="contact-text">
+                    <i class="fa-solid fa-envelope"></i> board@faunafind.org<br>
+                    <i class="fa-solid fa-phone"></i> +41 (22) 555-0192
+                </p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container bottom-bar">
+                <p>&copy; 2026 FaunaFind Portal Initiative. Open Source Data under CC-BY 4.0 Framework.</p>
+                <p>Designed with precision for natural preservation.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

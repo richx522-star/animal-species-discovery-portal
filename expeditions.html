@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expeditions Portal | FaunaFind</title>
+    <link rel="stylesheet" href="./index.css">
+    <link rel="stylesheet" href="./expeditions.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-leaf"></i> Fauna<span>Find</span>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="species-directory.html">Species Directory</a>
+                <a href="#" class="active">Expeditions</a>
+                <a href="#">Conservation</a>
+                <a href="#">Map</a>
+            </nav>
+            <div class="header-actions">
+                <button class="search-trigger"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <a href="#" class="btn btn-primary">Report a Finding</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="expeditions-main">
+        
+        <section class="live-spotlight-hero">
+            <div class="hero-backdrop-overlay"></div>
+            <div class="container spotlight-container">
+                <div class="spotlight-content">
+                    <span class="live-pulse-tag"><span class="pulse-dot"></span> Telemetry Link Established</span>
+                    <span class="sub-title">Flagship Research Initiative</span>
+                    <h1>The Mariana Trench <br>Abyssal Survey</h1>
+                    <p>Our deep-sea research submarine is transmitting continuous telemetry from 8,000 meters below sea level, charting hydrothermal vents and detecting extreme marine taxonomy.</p>
+                    
+                    <div class="telemetry-deck">
+                        <div class="telemetry-node">
+                            <span class="label">Platform</span>
+                            <span class="value">Nautilus II Sub</span>
+                        </div>
+                        <div class="telemetry-node">
+                            <span class="label">Depth Level</span>
+                            <span class="value">-8,412 Meters</span>
+                        </div>
+                        <div class="telemetry-node">
+                            <span class="label">Mission Status</span>
+                            <span class="value accent">In Progress</span>
+                        </div>
+                    </div>
+                    
+                    <div class="action-row">
+                        <a href="#" class="btn btn-accent">Track Submarine Live</a>
+                        <a href="#all-missions" class="btn btn-outline">Explore Other Sectors</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="all-missions" class="mission-registry-section">
+            <div class="container">
+                
+                <div class="section-header">
+                    <div>
+                        <span class="sub-title">Global Deployment</span>
+                        <h2>Active & Historical Log Entries</h2>
+                    </div>
+                    <div class="registry-tabs">
+                        <button class="tab-btn active">All Operations</button>
+                        <button class="tab-btn">Active</button>
+                        <button class="tab-btn">Completed</button>
+                    </div>
+                </div>
+
+                <div class="expeditions-grid">
+                    
+                    <div class="mission-card status-active">
+                        <div class="mission-banner-img" style="background-image: url('https://images.unsplash.com/photo-1542273917363-3b1817f69a2d?auto=format&fit=crop&w=600&q=80');">
+                            <span class="status-indicator-tag tag-active">Active Operation</span>
+                        </div>
+                        <div class="mission-card-body">
+                            <div class="mission-meta-top">
+                                <span><i class="fa-solid fa-compass"></i> Indo-Malayan Realm</span>
+                                <span>Day 24 / 45</span>
+                            </div>
+                            <h3>Borneo Canopy Canopy Biome Survey</h3>
+                            <p>Deploying automated drone arrays into unmapped primary rainforest layers to catalogue canopy reptiles and isolated birds of paradise.</p>
+                            
+                            <div class="progress-container">
+                                <div class="progress-label-row">
+                                    <span>Data Harvested</span>
+                                    <span>64%</span>
+                                </div>
+                                <div class="progress-bar"><div class="fill" style="width: 64%;"></div></div>
+                            </div>
+                            
+                            <a href="#" class="btn-text-link">Access Field Journal <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="mission-card status-active">
+                        <div class="mission-banner-img" style="background-image: url('https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=80');">
+                            <span class="status-indicator-tag tag-active">Active Operation</span>
+                        </div>
+                        <div class="mission-card-body">
+                            <div class="mission-meta-top">
+                                <span><i class="fa-solid fa-compass"></i> Palearctic Zone</span>
+                                <span>Day 11 / 30</span>
+                            </div>
+                            <h3>Altai Mountains Snow Leopard Track</h3>
+                            <p>Setting up a synchronized high-altitude network of localized infrared trail cameras to monitor seasonal migratory corridors.</p>
+                            
+                            <div class="progress-container">
+                                <div class="progress-label-row">
+                                    <span>Data Harvested</span>
+                                    <span>32%</span>
+                                </div>
+                                <div class="progress-bar"><div class="fill" style="width: 32%;"></div></div>
+                            </div>
+                            
+                            <a href="#" class="btn-text-link">Access Field Journal <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="mission-card status-completed">
+                        <div class="mission-banner-img" style="background-image: url('https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=600&q=80');">
+                            <span class="status-indicator-tag tag-completed">Archived & Verified</span>
+                        </div>
+                        <div class="mission-card-body">
+                            <div class="mission-meta-top">
+                                <span><i class="fa-solid fa-compass"></i> Australasian Sector</span>
+                                <span>Concluded June 2026</span>
+                            </div>
+                            <h3>Polynesian Limestone Karst Audit</h3>
+                            <p>An exhaustive ground-level biological exploration resulting in the formal classification of the rare Sapphire-Tailed Gecko.</p>
+                            
+                            <div class="progress-container">
+                                <div class="progress-label-row">
+                                    <span>Taxons Authenticated</span>
+                                    <span>100%</span>
+                                </div>
+                                <div class="progress-bar"><div class="fill verified" style="width: 100%;"></div></div>
+                            </div>
+                            
+                            <a href="#" class="btn-text-link">View Published Records <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="proposal-cta-section">
+            <div class="container visual-split-box">
+                <div class="proposal-text-block">
+                    <span class="sub-title">Field Directives</span>
+                    <h2>Fund or Propose a Scientific Expedition</h2>
+                    <p>Are you coordinating academic fieldwork or exploring a vulnerable, undocumented ecosystem? FaunaFind offers infrastructure frameworks, non-invasive genetic sampling field kits, and conservation data grants for accredited institutions.</p>
+                    <div class="cta-actions">
+                        <a href="#" class="btn btn-accent">Apply for Research Grant</a>
+                        <a href="#" class="btn btn-outline">Submission Protocols</a>
+                    </div>
+                </div>
+                <div class="proposal-graphic-block" style="background-image: url('https://images.unsplash.com/photo-1470240731273-7821a6eeb6bd?auto=format&fit=crop&w=800&q=80');"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col description-col">
+                <a href="#" class="logo footer-logo">
+                    <i class="fa-solid fa-leaf"></i> Fauna<span>Find</span>
+                </a>
+                <p class="footer-desc">
+                    FaunaFind is an open-access global biodiversity network dedicated to cataloging undiscovered, rare, and endangered animal species to push the boundaries of conservation science.
+                </p>
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Exploration</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Species Index Matrix</a></li>
+                    <li><a href="#">Active Field Journals</a></li>
+                    <li><a href="#">Conservation Grants</a></li>
+                    <li><a href="#">Taxonomic Submission Guidelines</a></li>
+                    <li><a href="#">Global Bio-Map Framework</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Resources & Legal</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Open API Access</a></li>
+                    <li><a href="#">Research Permissions</a></li>
+                    <li><a href="#">Data Privacy Shield</a></li>
+                    <li><a href="#">Terms of Taxonomy Use</a></li>
+                    <li><a href="#">Contact Editorial Board</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col contact-col">
+                <h4>Global Headquarters</h4>
+                <p class="address-text">
+                    <i class="fa-solid fa-building-columns"></i>
+                    The International Bio-Diversity Institute<br>
+                    Suite 404, Eco-Systems Tower<br>
+                    Geneva, 1201 Switzerland
+                </p>
+                <p class="contact-text">
+                    <i class="fa-solid fa-envelope"></i> board@faunafind.org<br>
+                    <i class="fa-solid fa-phone"></i> +41 (22) 555-0192
+                </p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container bottom-bar">
+                <p>&copy; 2026 FaunaFind Portal Initiative. Open Source Data under CC-BY 4.0 Framework.</p>
+                <p>Designed with precision for natural preservation.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

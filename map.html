@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Bio-Map Framework | FaunaFind</title>
+    <link rel="stylesheet" href="./index.css">
+    <link rel="stylesheet" href="./map.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header (Consistent with ecosystem layout flow) -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-leaf"></i> Fauna<span>Find</span>
+            </a>
+            <nav class="nav-links">
+                <a href="./index.html">Home</a>
+                <a href="./species-directory.html">Species Directory</a>
+                <a href="./expeditions.html">Expeditions</a>
+                <a href="./conversation.html">Conservation</a>
+                <a href="./map.html">Map</a>
+            </nav>
+            <div class="header-actions">
+                <button class="search-trigger"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <a href="#" class="btn btn-primary">Report a Finding</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Map Fullscreen Split Screen Panel Workspace -->
+    <main class="map-dashboard-container">
+        
+        <!-- Sidebar Map Coordinates Controls Panel -->
+        <aside class="map-sidebar">
+            <div class="sidebar-header-block">
+                <span class="live-signal"><span class="glow-dot"></span> GIS Telemetry Live</span>
+                <h2>Spatio-Temporal Registry</h2>
+                <p>Tracking telemetry pings, observation bounds, and certified sighting coordinates globally.</p>
+            </div>
+
+            <!-- Registry Location Search Control Cluster -->
+            <div class="map-search-box">
+                <i class="fa-solid fa-location-crosshairs icon-left"></i>
+                <input type="text" placeholder="Filter by biome, country, coordinates...">
+            </div>
+
+            <!-- Quick Toggle Status Layer Filters -->
+            <div class="layer-selector-cluster">
+                <span class="cluster-label">Active Overlays:</span>
+                <div class="chips-row">
+                    <button class="layer-chip active"><i class="fa-solid fa-eye"></i> Sightings</button>
+                    <button class="layer-chip"><i class="fa-solid fa-shield-halved"></i> Reserves</button>
+                    <button class="layer-chip"><i class="fa-solid fa-radar"></i> Expeditions</button>
+                </div>
+            </div>
+
+            <!-- Coordinate Dynamic Targeted Feed List -->
+            <div class="coordinates-feed">
+                <span class="feed-title">Latest Verified Ingestions</span>
+                
+                <!-- Sighting Target Feed Item 1 -->
+                <div class="feed-card active-target">
+                    <div class="card-lead">
+                        <span class="taxon-badge class-mammal">Mammalia</span>
+                        <span class="coord-stamp">27.9881° N, 86.9250° E</span>
+                    </div>
+                    <h3>Clouded Nebula Leopard</h3>
+                    <p class="loc-desc"><i class="fa-solid fa-location-dot"></i> Eastern Himalayas Range</p>
+                    <div class="card-footer-meta">
+                        <span>Reliability Index: <strong>98.4%</strong></span>
+                        <span class="time-ago">2m ago</span>
+                    </div>
+                </div>
+
+                <!-- Sighting Target Feed Item 2 -->
+                <div class="feed-card">
+                    <div class="card-lead">
+                        <span class="taxon-badge class-reptile">Reptilia</span>
+                        <span class="coord-stamp">14.0122° S, 171.7411° W</span>
+                    </div>
+                    <h3>Sapphire-Tailed Gecko</h3>
+                    <p class="loc-desc"><i class="fa-solid fa-location-dot"></i> Limestone Karst Islet</p>
+                    <div class="card-footer-meta">
+                        <span>Reliability Index: <strong>91.2%</strong></span>
+                        <span class="time-ago">1h ago</span>
+                    </div>
+                </div>
+
+                <!-- Sighting Target Feed Item 3 -->
+                <div class="feed-card">
+                    <div class="card-lead">
+                        <span class="taxon-badge class-amphibian">Amphibia</span>
+                        <span class="coord-stamp">3.4653° S, 62.2159° W</span>
+                    </div>
+                    <h3>Glass Crystalline Frog</h3>
+                    <p class="loc-desc"><i class="fa-solid fa-location-dot"></i> Juruá River Basin, Amazon</p>
+                    <div class="card-footer-meta">
+                        <span>Reliability Index: <strong>89.7%</strong></span>
+                        <span class="time-ago">5h ago</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Map Graphic Viewport Box Container -->
+        <section class="map-viewport-wrapper">
+            <!-- Simulated Dark Graphic Map Interface Layer Background Placeholder -->
+            <div class="simulated-gis-map-canvas">
+                <!-- Overlay Elements Representing Map Coordinates Nodes Pins -->
+                <div class="map-node-pin pin-1 active" style="top: 35%; left: 68%;">
+                    <div class="pulse-ring"></div>
+                    <div class="pin-dot"></div>
+                    <!-- Tooltip Card Inside Map Workspace Window Component -->
+                    <div class="map-popover-window">
+                        <h4>Clouded Nebula Leopard</h4>
+                        <p class="coordinates-line">27.9881° N, 86.9250° E</p>
+                        <span class="verification-pill"><i class="fa-solid fa-circle-check"></i> Primary Sighting Verified</span>
+                    </div>
+                </div>
+
+                <div class="map-node-pin pin-2" style="top: 55%; left: 82%;">
+                    <div class="pulse-ring"></div>
+                    <div class="pin-dot"></div>
+                </div>
+
+                <div class="map-node-pin pin-3" style="top: 62%; left: 32%;">
+                    <div class="pulse-ring"></div>
+                    <div class="pin-dot"></div>
+                </div>
+
+                <!-- Floating System Map Configuration View Tools Panel Box Controls -->
+                <div class="map-floating-controls-panel">
+                    <button aria-label="Zoom In"><i class="fa-solid fa-plus"></i></button>
+                    <button aria-label="Zoom Out"><i class="fa-solid fa-minus"></i></button>
+                    <span class="control-divider"></span>
+                    <button aria-label="Recenter Map Orient"><i class="fa-solid fa-compass"></i></button>
+                    <button aria-label="Toggle Satellite Topography Layer Mode"><i class="fa-solid fa-layer-group"></i></button>
+                </div>
+
+                <!-- Dynamic Live Scale Vector Map Key Legend Box Badge Indicator -->
+                <div class="map-scale-legend-badge">
+                    <span class="scale-text">Data Resolution Cluster Grid: 30m / Linear Trace Mode</span>
+                    <div class="scale-vector-bar"><span>1000 km</span></div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>

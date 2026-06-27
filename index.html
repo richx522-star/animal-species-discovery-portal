@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FaunaFind | Explore & Discover Earth's Wildlife</title>
+    <link rel="stylesheet" href="./index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-leaf"></i> Fauna<span>Find</span>
+            </a>
+            <nav class="nav-links">
+                <a href="./index.html">Home</a>
+                <a href="./species directory.html">Species Directory</a>
+                <a href="./expeditions.html">Expeditions</a>
+                <a href="./conversation.html">Conservation</a>
+                <a href="./map.html">Map</a>
+            </nav>
+            <div class="header-actions">
+                <button class="search-trigger"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <a href="#" class="btn btn-primary">Report a Finding</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <span class="hero-badge"><i class="fa-solid fa-earth-americas"></i> Living Planet Index 2026</span>
+                <h1>Unveiling the Earth’s <br><em>Undiscovered</em> Wonders</h1>
+                <p>Join a global network of biologists, researchers, and citizen scientists documenting rare and newly discovered animal species across the globe.</p>
+                <div class="search-bar-container">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" placeholder="Search by species name, habitat, region...">
+                    <button class="btn btn-accent">Explore Portal</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats-section">
+            <div class="container stats-grid">
+                <div class="stat-item">
+                    <h3>14,200+</h3>
+                    <p>Catalogued Species</p>
+                </div>
+                <div class="stat-item">
+                    <h3>342</h3>
+                    <p>Discovered This Year</p>
+                </div>
+                <div class="stat-item">
+                    <h3>1,850</h3>
+                    <p>Active Field Botanists</p>
+                </div>
+                <div class="stat-item">
+                    <h3>89</h3>
+                    <p>Protected Expeditions</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="discoveries-section">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <span class="sub-title">Latest Archives</span>
+                        <h2>Recent Species Discovered</h2>
+                    </div>
+                    <a href="#" class="view-all-link">View All Discoveries <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="cards-grid">
+                    <div class="species-card">
+                        <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=600&q=80');">
+                            <span class="badge status-new">New Discovery</span>
+                        </div>
+                        <div class="card-content">
+                            <span class="species-class">Mammalia • Panthera</span>
+                            <h3>Clouded Nebula Leopard</h3>
+                            <p>Found deep in the misty peaks of the Eastern Himalayas, displaying unique celestial coat variations.</p>
+                            <div class="card-meta">
+                                <span><i class="fa-solid fa-location-dot"></i> Himalayas</span>
+                                <span><strong>June 2026</strong></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="species-card">
+                        <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1504450758481-7338eba7524a?auto=format&fit=crop&w=600&q=80');">
+                            <span class="badge status-endangered">Critically Endangered</span>
+                        </div>
+                        <div class="card-content">
+                            <span class="species-class">Reptilia • Gekkonidae</span>
+                            <h3>Sapphire-Tailed Gecko</h3>
+                            <p>An extraordinary nocturnal gecko discovered on an isolated limestone karst island in the Pacific.</p>
+                            <div class="card-meta">
+                                <span><i class="fa-solid fa-location-dot"></i> Polynesia</span>
+                                <span><strong>May 2026</strong></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="species-card">
+                        <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1552410260-0fd9b577afa6?auto=format&fit=crop&w=600&q=80');">
+                            <span class="badge status-verified">Verified</span>
+                        </div>
+                        <div class="card-content">
+                            <span class="species-class">Aves • Paradiseidae</span>
+                            <h3>Emerald Ribbon Bird</h3>
+                            <p>Documented by drone mapping crews inside the dense, untouched canopies of the New Guinea rainforest.</p>
+                            <div class="card-meta">
+                                <span><i class="fa-solid fa-location-dot"></i> New Guinea</span>
+                                <span><strong>April 2026</strong></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="habitat-section">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="sub-title">Taxonomy Explorer</span>
+                    <h2>Explore Species by Ecosystem</h2>
+                </div>
+                <div class="habitat-grid">
+                    <div class="habitat-box" style="background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=400&q=80');">
+                        <h3>Deep Oceans</h3>
+                    </div>
+                    <div class="habitat-box" style="background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1542273917363-3b1817f69a2d?auto=format&fit=crop&w=400&q=80');">
+                        <h3>Rainforests</h3>
+                    </div>
+                    <div class="habitat-box" style="background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=400&q=80');">
+                        <h3>Arid Deserts</h3>
+                    </div>
+                    <div class="habitat-box" style="background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=400&q=80');">
+                        <h3>Alpine Peaks</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="showcase-section">
+            <div class="showcase-container">
+                <div class="showcase-image" style="background-image: url('https://images.unsplash.com/photo-1470240731273-7821a6eeb6bd?auto=format&fit=crop&w=1000&q=80');"></div>
+                <div class="showcase-text">
+                    <span class="sub-title">Mission-Critical Initiative</span>
+                    <h2>Mapping the Unseen Biosphere Before it Fades</h2>
+                    <p>Nearly 80% of Earth’s terrestrial and marine wildlife remains undocumented. Our ongoing global biodiversity initiative maps critical ecological hotspots to establish international protective sanctuaries.</p>
+                    <div class="points-list">
+                        <div class="point-item">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <div>
+                                <h4>Habitat Protection Protocols</h4>
+                                <p>Securing structural boundaries for newly logged vulnerable biomes.</p>
+                            </div>
+                        </div>
+                        <div class="point-item">
+                            <i class="fa-solid fa-dna"></i>
+                            <div>
+                                <h4>Genetic Preservation Pipelines</h4>
+                                <p>Non-invasive field sampling setups for taxonomy database validation.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-primary" style="margin-top: 1.5rem;">Learn About Our Science</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="expedition-section">
+            <div class="container">
+                <div class="expedition-banner">
+                    <div class="expedition-content">
+                        <span class="live-tag"><span class="dot"></span> Active Mission</span>
+                        <h2>The Mariana Trench Abyssal Survey</h2>
+                        <p>Our research submarine is currently transmitting telemetry from 8,000 meters below sea level, mapping uncharted hydrothermal vents.</p>
+                        <div class="expedition-meta">
+                            <div class="meta-block"><strong>Vessel:</strong> <span>Nautilus II</span></div>
+                            <div class="meta-block"><strong>Duration:</strong> <span>45 Days Left</span></div>
+                        </div>
+                        <a href="#" class="btn btn-outline">Track Expedition Live</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="container cta-box">
+                <h2>Join the Global Explorer Network</h2>
+                <p>Get instant alerts when groundbreaking taxonomic discoveries are authenticated by peer-review councils.</p>
+                <form class="cta-form" onsubmit="event.preventDefault();">
+                    <input type="email" placeholder="Enter your academic or personal email" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col description-col">
+                <a href="#" class="logo footer-logo">
+                    <i class="fa-solid fa-leaf"></i> Fauna<span>Find</span>
+                </a>
+                <p class="footer-desc">
+                    FaunaFind is an open-access global biodiversity network dedicated to cataloging undiscovered, rare, and endangered animal species to push the boundaries of conservation science.
+                </p>
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Exploration</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Species Index Matrix</a></li>
+                    <li><a href="#">Active Field Journals</a></li>
+                    <li><a href="#">Conservation Grants</a></li>
+                    <li><a href="#">Taxonomic Submission Guidelines</a></li>
+                    <li><a href="#">Global Bio-Map Framework</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Resources & Legal</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Open API Access</a></li>
+                    <li><a href="#">Research Permissions</a></li>
+                    <li><a href="#">Data Privacy Shield</a></li>
+                    <li><a href="#">Terms of Taxonomy Use</a></li>
+                    <li><a href="#">Contact Editorial Board</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col contact-col">
+                <h4>Global Headquarters</h4>
+                <p class="address-text">
+                    <i class="fa-solid fa-building-columns"></i>
+                    The International Bio-Diversity Institute<br>
+                    Suite 404, Eco-Systems Tower<br>
+                    Geneva, 1201 Switzerland
+                </p>
+                <p class="contact-text">
+                    <i class="fa-solid fa-envelope"></i> board@faunafind.org<br>
+                    <i class="fa-solid fa-phone"></i> +41 (22) 555-0192
+                </p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container bottom-bar">
+                <p>&copy; 2026 FaunaFind Portal Initiative. Open Source Data under CC-BY 4.0 Framework.</p>
+                <p>Designed with precision for natural preservation.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
